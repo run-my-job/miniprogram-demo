@@ -2,11 +2,11 @@ name: PR Lint Check
 
 on:
   pull_request:
-    branches: [ master ]
+    branches: [master]
 
 jobs:
   eslint-changed:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
